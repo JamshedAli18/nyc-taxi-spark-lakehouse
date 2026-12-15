@@ -1,0 +1,20 @@
+# Data layers (about 2.6 GB, rebuilt by the notebook)
+raw/
+bronze/
+silver/
+gold/
+ml/
+lake/
+*.parquet
+*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Secrets and local settings
+.env
+.vscode/
+.DS_Store
+Thumbs.db
