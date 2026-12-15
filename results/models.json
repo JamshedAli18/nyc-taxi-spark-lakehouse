@@ -1,0 +1,54 @@
+{
+  "linear_regression": {
+    "train_seconds": 26.5,
+    "valid": {
+      "mae": 9.008,
+      "rmse": 19.218,
+      "wape": 19.288
+    },
+    "test": {
+      "mae": 9.687,
+      "rmse": 21.386,
+      "wape": 21.244
+    }
+  },
+  "gbt_d5_i50": {
+    "train_seconds": 158.8,
+    "valid": {
+      "mae": 8.271,
+      "rmse": 17.96,
+      "wape": 17.71
+    },
+    "test": {
+      "mae": 9.073,
+      "rmse": 20.574,
+      "wape": 19.896
+    }
+  },
+  "gbt_d8_i50": {
+    "train_seconds": 239.8,
+    "valid": {
+      "mae": 7.69,
+      "rmse": 17.053,
+      "wape": 16.465
+    },
+    "test": {
+      "mae": 8.323,
+      "rmse": 19.423,
+      "wape": 18.252
+    }
+  },
+  "best_gbt": "gbt_d8_i50",
+  "gbt_feature_importance": {
+    "lag_168h": 0.6234,
+    "lag_1h": 0.1538,
+    "zone_hour_mean_train": 0.1105,
+    "hour": 0.0349,
+    "lag_24h": 0.0219,
+    "zone_mean_train": 0.0185,
+    "weekday": 0.0174,
+    "roll_24h": 0.0151,
+    "is_holiday": 0.0032,
+    "is_weekend": 0.0013
+  }
+}

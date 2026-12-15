@@ -1,0 +1,30 @@
+{
+  "rows": 2964475,
+  "write_seconds": {
+    "small_1000": 87.9,
+    "compact_2": 34.7
+  },
+  "files": {
+    "small_1000": 1000,
+    "compact_2": 2
+  },
+  "mb": {
+    "small_1000": 101.5,
+    "compact_2": 81.7
+  },
+  "read_tasks": {
+    "small_1000": 32,
+    "compact_2": 2
+  },
+  "seconds": {
+    "small_1000": {
+      "count_rows": 2.818,
+      "avg_by_payment": 3.172
+    },
+    "compact_2": {
+      "count_rows": 0.44,
+      "avg_by_payment": 0.973
+    }
+  },
+  "exp2a_december_read_tasks": 2
+}

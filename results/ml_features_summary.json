@@ -1,0 +1,13 @@
+{
+  "build_seconds": 40.6,
+  "zones_kept": 107,
+  "rows": {
+    "valid": 77040,
+    "train": 765264,
+    "test": 79608
+  },
+  "trips_covered": 40153880,
+  "zero_hours_pct": 16.13,
+  "dst_anomaly_rows": 214,
+  "holiday_rows": 25680
+}

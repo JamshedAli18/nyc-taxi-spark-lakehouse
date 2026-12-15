@@ -1,0 +1,470 @@
+{
+  "ci": {
+    "gbt": {
+      "mae": 8.32,
+      "ci95": [
+        7.88,
+        8.79
+      ]
+    },
+    "linear": {
+      "mae": 9.69,
+      "ci95": [
+        9.04,
+        10.4
+      ]
+    },
+    "last_hour": {
+      "mae": 11.52,
+      "ci95": [
+        10.61,
+        12.38
+      ]
+    },
+    "seasonal_naive": {
+      "mae": 15.58,
+      "ci95": [
+        13.2,
+        18.18
+      ]
+    },
+    "gbt_vs_last_hour_pct_lower_mae": {
+      "ci95": [
+        22.81,
+        31.83
+      ]
+    }
+  },
+  "by_borough": [
+    {
+      "borough": "Manhattan",
+      "share_trips_pct": 89.53,
+      "mae_gbt": 12.38,
+      "mae_last_hour": 17.31,
+      "wape_gbt": 17.0
+    },
+    {
+      "borough": "Queens",
+      "share_trips_pct": 8.83,
+      "mae_gbt": 5.51,
+      "mae_last_hour": 7.47,
+      "wape_gbt": 24.32
+    },
+    {
+      "borough": "Brooklyn",
+      "share_trips_pct": 1.29,
+      "mae_gbt": 1.47,
+      "mae_last_hour": 1.77,
+      "wape_gbt": 58.18
+    },
+    {
+      "borough": "Unknown",
+      "share_trips_pct": 0.26,
+      "mae_gbt": 3.59,
+      "mae_last_hour": 4.35,
+      "wape_gbt": 27.86
+    },
+    {
+      "borough": "N/A",
+      "share_trips_pct": 0.06,
+      "mae_gbt": 1.7,
+      "mae_last_hour": 2.19,
+      "wape_gbt": 58.74
+    },
+    {
+      "borough": "Bronx",
+      "share_trips_pct": 0.03,
+      "mae_gbt": 1.07,
+      "mae_last_hour": 1.23,
+      "wape_gbt": 79.19
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 0,
+      "share_trips_pct": 2.96,
+      "mae_gbt": 8.92,
+      "mae_last_hour": 17.86,
+      "wape_gbt": 27.56
+    },
+    {
+      "hour": 1,
+      "share_trips_pct": 1.79,
+      "mae_gbt": 5.73,
+      "mae_last_hour": 14.2,
+      "wape_gbt": 29.28
+    },
+    {
+      "hour": 2,
+      "share_trips_pct": 1.1,
+      "mae_gbt": 3.72,
+      "mae_last_hour": 8.25,
+      "wape_gbt": 30.92
+    },
+    {
+      "hour": 3,
+      "share_trips_pct": 0.71,
+      "mae_gbt": 2.5,
+      "mae_last_hour": 5.36,
+      "wape_gbt": 32.02
+    },
+    {
+      "hour": 4,
+      "share_trips_pct": 0.55,
+      "mae_gbt": 2.32,
+      "mae_last_hour": 4.34,
+      "wape_gbt": 38.56
+    },
+    {
+      "hour": 5,
+      "share_trips_pct": 0.56,
+      "mae_gbt": 2.33,
+      "mae_last_hour": 5.41,
+      "wape_gbt": 37.77
+    },
+    {
+      "hour": 6,
+      "share_trips_pct": 1.2,
+      "mae_gbt": 3.76,
+      "mae_last_hour": 7.64,
+      "wape_gbt": 28.59
+    },
+    {
+      "hour": 7,
+      "share_trips_pct": 2.47,
+      "mae_gbt": 7.3,
+      "mae_last_hour": 14.87,
+      "wape_gbt": 27.07
+    },
+    {
+      "hour": 8,
+      "share_trips_pct": 3.47,
+      "mae_gbt": 7.77,
+      "mae_last_hour": 13.0,
+      "wape_gbt": 20.46
+    },
+    {
+      "hour": 9,
+      "share_trips_pct": 3.93,
+      "mae_gbt": 6.92,
+      "mae_last_hour": 11.29,
+      "wape_gbt": 16.06
+    },
+    {
+      "hour": 10,
+      "share_trips_pct": 4.44,
+      "mae_gbt": 7.02,
+      "mae_last_hour": 10.98,
+      "wape_gbt": 14.44
+    },
+    {
+      "hour": 11,
+      "share_trips_pct": 4.96,
+      "mae_gbt": 7.84,
+      "mae_last_hour": 10.08,
+      "wape_gbt": 14.45
+    },
+    {
+      "hour": 12,
+      "share_trips_pct": 5.44,
+      "mae_gbt": 8.69,
+      "mae_last_hour": 9.82,
+      "wape_gbt": 14.6
+    },
+    {
+      "hour": 13,
+      "share_trips_pct": 5.63,
+      "mae_gbt": 8.76,
+      "mae_last_hour": 9.07,
+      "wape_gbt": 14.23
+    },
+    {
+      "hour": 14,
+      "share_trips_pct": 6.1,
+      "mae_gbt": 9.68,
+      "mae_last_hour": 10.41,
+      "wape_gbt": 14.5
+    },
+    {
+      "hour": 15,
+      "share_trips_pct": 6.42,
+      "mae_gbt": 10.35,
+      "mae_last_hour": 10.71,
+      "wape_gbt": 14.73
+    },
+    {
+      "hour": 16,
+      "share_trips_pct": 6.48,
+      "mae_gbt": 9.81,
+      "mae_last_hour": 10.32,
+      "wape_gbt": 13.84
+    },
+    {
+      "hour": 17,
+      "share_trips_pct": 6.86,
+      "mae_gbt": 11.44,
+      "mae_last_hour": 13.1,
+      "wape_gbt": 15.25
+    },
+    {
+      "hour": 18,
+      "share_trips_pct": 7.17,
+      "mae_gbt": 13.41,
+      "mae_last_hour": 13.03,
+      "wape_gbt": 17.09
+    },
+    {
+      "hour": 19,
+      "share_trips_pct": 6.34,
+      "mae_gbt": 12.07,
+      "mae_last_hour": 15.34,
+      "wape_gbt": 17.38
+    },
+    {
+      "hour": 20,
+      "share_trips_pct": 5.84,
+      "mae_gbt": 12.19,
+      "mae_last_hour": 14.02,
+      "wape_gbt": 19.08
+    },
+    {
+      "hour": 21,
+      "share_trips_pct": 5.93,
+      "mae_gbt": 13.28,
+      "mae_last_hour": 13.06,
+      "wape_gbt": 20.46
+    },
+    {
+      "hour": 22,
+      "share_trips_pct": 5.4,
+      "mae_gbt": 12.49,
+      "mae_last_hour": 14.59,
+      "wape_gbt": 21.12
+    },
+    {
+      "hour": 23,
+      "share_trips_pct": 4.25,
+      "mae_gbt": 11.42,
+      "mae_last_hour": 19.67,
+      "wape_gbt": 24.57
+    }
+  ],
+  "by_day_type": [
+    {
+      "day_type": "Christmas Day (25 Dec)",
+      "days": 1,
+      "mae_gbt": 6.28,
+      "mae_last_hour": 6.13,
+      "mae_seasonal": 35.32
+    },
+    {
+      "day_type": "Christmas week (24-31 Dec, excl. 25)",
+      "days": 7,
+      "mae_gbt": 7.87,
+      "mae_last_hour": 8.38,
+      "mae_seasonal": 18.9
+    },
+    {
+      "day_type": "Thanksgiving (28 Nov)",
+      "days": 1,
+      "mae_gbt": 7.85,
+      "mae_last_hour": 7.81,
+      "mae_seasonal": 34.03
+    },
+    {
+      "day_type": "normal days",
+      "days": 52,
+      "mae_gbt": 8.07,
+      "mae_last_hour": 12.34,
+      "mae_seasonal": 12.35
+    }
+  ],
+  "daily_test": [
+    {
+      "date": "2024-12-01",
+      "mae_gbt": 7.75,
+      "mae_last_hour": 10.2,
+      "mae_seasonal": 13.94
+    },
+    {
+      "date": "2024-12-02",
+      "mae_gbt": 7.09,
+      "mae_last_hour": 11.29,
+      "mae_seasonal": 9.63
+    },
+    {
+      "date": "2024-12-03",
+      "mae_gbt": 7.24,
+      "mae_last_hour": 12.71,
+      "mae_seasonal": 11.6
+    },
+    {
+      "date": "2024-12-04",
+      "mae_gbt": 8.31,
+      "mae_last_hour": 12.9,
+      "mae_seasonal": 17.53
+    },
+    {
+      "date": "2024-12-05",
+      "mae_gbt": 10.82,
+      "mae_last_hour": 14.2,
+      "mae_seasonal": 33.27
+    },
+    {
+      "date": "2024-12-06",
+      "mae_gbt": 10.76,
+      "mae_last_hour": 14.24,
+      "mae_seasonal": 25.69
+    },
+    {
+      "date": "2024-12-07",
+      "mae_gbt": 9.06,
+      "mae_last_hour": 13.28,
+      "mae_seasonal": 22.27
+    },
+    {
+      "date": "2024-12-08",
+      "mae_gbt": 7.69,
+      "mae_last_hour": 12.64,
+      "mae_seasonal": 16.32
+    },
+    {
+      "date": "2024-12-09",
+      "mae_gbt": 7.06,
+      "mae_last_hour": 11.1,
+      "mae_seasonal": 8.86
+    },
+    {
+      "date": "2024-12-10",
+      "mae_gbt": 8.54,
+      "mae_last_hour": 13.31,
+      "mae_seasonal": 10.48
+    },
+    {
+      "date": "2024-12-11",
+      "mae_gbt": 9.44,
+      "mae_last_hour": 14.44,
+      "mae_seasonal": 10.51
+    },
+    {
+      "date": "2024-12-12",
+      "mae_gbt": 10.01,
+      "mae_last_hour": 14.39,
+      "mae_seasonal": 10.81
+    },
+    {
+      "date": "2024-12-13",
+      "mae_gbt": 10.27,
+      "mae_last_hour": 14.6,
+      "mae_seasonal": 9.98
+    },
+    {
+      "date": "2024-12-14",
+      "mae_gbt": 9.67,
+      "mae_last_hour": 14.24,
+      "mae_seasonal": 10.36
+    },
+    {
+      "date": "2024-12-15",
+      "mae_gbt": 7.55,
+      "mae_last_hour": 13.01,
+      "mae_seasonal": 8.71
+    },
+    {
+      "date": "2024-12-16",
+      "mae_gbt": 7.38,
+      "mae_last_hour": 10.84,
+      "mae_seasonal": 8.17
+    },
+    {
+      "date": "2024-12-17",
+      "mae_gbt": 7.08,
+      "mae_last_hour": 12.38,
+      "mae_seasonal": 9.0
+    },
+    {
+      "date": "2024-12-18",
+      "mae_gbt": 8.36,
+      "mae_last_hour": 14.8,
+      "mae_seasonal": 11.1
+    },
+    {
+      "date": "2024-12-19",
+      "mae_gbt": 8.2,
+      "mae_last_hour": 13.28,
+      "mae_seasonal": 12.25
+    },
+    {
+      "date": "2024-12-20",
+      "mae_gbt": 9.2,
+      "mae_last_hour": 12.84,
+      "mae_seasonal": 13.96
+    },
+    {
+      "date": "2024-12-21",
+      "mae_gbt": 9.27,
+      "mae_last_hour": 12.03,
+      "mae_seasonal": 15.49
+    },
+    {
+      "date": "2024-12-22",
+      "mae_gbt": 8.05,
+      "mae_last_hour": 10.66,
+      "mae_seasonal": 12.57
+    },
+    {
+      "date": "2024-12-23",
+      "mae_gbt": 7.84,
+      "mae_last_hour": 8.89,
+      "mae_seasonal": 12.78
+    },
+    {
+      "date": "2024-12-24",
+      "mae_gbt": 9.35,
+      "mae_last_hour": 7.82,
+      "mae_seasonal": 22.09
+    },
+    {
+      "date": "2024-12-25",
+      "mae_gbt": 6.28,
+      "mae_last_hour": 6.13,
+      "mae_seasonal": 35.32
+    },
+    {
+      "date": "2024-12-26",
+      "mae_gbt": 8.2,
+      "mae_last_hour": 7.53,
+      "mae_seasonal": 28.6
+    },
+    {
+      "date": "2024-12-27",
+      "mae_gbt": 6.71,
+      "mae_last_hour": 8.13,
+      "mae_seasonal": 23.37
+    },
+    {
+      "date": "2024-12-28",
+      "mae_gbt": 7.34,
+      "mae_last_hour": 9.03,
+      "mae_seasonal": 19.57
+    },
+    {
+      "date": "2024-12-29",
+      "mae_gbt": 6.62,
+      "mae_last_hour": 8.62,
+      "mae_seasonal": 14.59
+    },
+    {
+      "date": "2024-12-30",
+      "mae_gbt": 6.74,
+      "mae_last_hour": 7.84,
+      "mae_seasonal": 10.9
+    },
+    {
+      "date": "2024-12-31",
+      "mae_gbt": 10.09,
+      "mae_last_hour": 9.67,
+      "mae_seasonal": 13.18
+    }
+  ]
+}

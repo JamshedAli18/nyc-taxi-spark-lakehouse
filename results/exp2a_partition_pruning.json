@@ -1,0 +1,25 @@
+{
+  "flat_write_seconds": 388.4,
+  "files": {
+    "partitioned": 12,
+    "flat": 12
+  },
+  "mb": {
+    "partitioned": 1091.7,
+    "flat": 1174.6
+  },
+  "seconds": {
+    "partitioned": 1.428,
+    "flat": 1.299
+  },
+  "plan": {
+    "partitioned": {
+      "PartitionFilters": "isnotnull(year#2632), isnotnull(month#2633), (year#2632 = 2024), (month#2633 = 12)",
+      "PushedFilters": ""
+    },
+    "flat": {
+      "PartitionFilters": "",
+      "PushedFilters": "IsNotNull(year), IsNotNull(month), EqualTo(year,2024), EqualTo(month,12)"
+    }
+  }
+}

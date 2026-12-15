@@ -1,0 +1,21 @@
+{
+  "rows": 2964475,
+  "mb": {
+    "parquet": 77.7,
+    "csv": 514.2
+  },
+  "seconds": {
+    "count_rows": {
+      "parquet": 0.385,
+      "csv": 3.549
+    },
+    "avg_by_payment": {
+      "parquet": 0.914,
+      "csv": 11.136
+    },
+    "filter_long_trips": {
+      "parquet": 0.593,
+      "csv": 8.411
+    }
+  }
+}

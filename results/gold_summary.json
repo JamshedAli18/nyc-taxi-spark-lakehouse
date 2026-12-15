@@ -1,0 +1,14 @@
+{
+  "build_seconds": 147.8,
+  "hourly_table_seconds": 66.9,
+  "rows": {
+    "gold/hourly_zone_demand": 1061779,
+    "gold/daily_borough": 2915,
+    "gold/monthly_kpis": 12
+  },
+  "mb": {
+    "gold/hourly_zone_demand": 11.88,
+    "gold/daily_borough": 0.04,
+    "gold/monthly_kpis": 0.0
+  }
+}

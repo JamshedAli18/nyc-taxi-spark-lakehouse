@@ -1,0 +1,58 @@
+{
+  "mean_trips": {
+    "valid": 46.7,
+    "train": 43.03,
+    "test": 45.6
+  },
+  "seasonal_naive_168h": {
+    "valid": {
+      "mae": 12.037,
+      "rmse": 28.832,
+      "wape": 25.773
+    },
+    "train": {
+      "mae": 9.766,
+      "rmse": 22.928,
+      "wape": 22.698
+    },
+    "test": {
+      "mae": 15.578,
+      "rmse": 38.176,
+      "wape": 34.163
+    }
+  },
+  "last_hour_1h": {
+    "valid": {
+      "mae": 11.902,
+      "rmse": 26.085,
+      "wape": 25.485
+    },
+    "train": {
+      "mae": 11.13,
+      "rmse": 24.296,
+      "wape": 25.868
+    },
+    "test": {
+      "mae": 11.517,
+      "rmse": 25.448,
+      "wape": 25.257
+    }
+  },
+  "zone_hour_mean": {
+    "valid": {
+      "mae": 11.788,
+      "rmse": 27.267,
+      "wape": 25.24
+    },
+    "train": {
+      "mae": 10.052,
+      "rmse": 23.258,
+      "wape": 23.363
+    },
+    "test": {
+      "mae": 14.358,
+      "rmse": 33.532,
+      "wape": 31.487
+    }
+  }
+}

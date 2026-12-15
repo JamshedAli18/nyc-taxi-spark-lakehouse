@@ -1,0 +1,14 @@
+{
+  "build_seconds": 1137.6,
+  "bronze_rows": 41169720,
+  "duplicates_removed": 4,
+  "mb": 1091.7,
+  "profile": {
+    "passenger_null": 4089724,
+    "flex_fare": 4089724,
+    "rate_code_99": 4556470,
+    "adjustments": 733756,
+    "zero_distance": 776220,
+    "revenue": 1145563160.72
+  }
+}
